@@ -1,0 +1,12 @@
+# Executáveis
+main
+sortviz
+
+# Arquivos de debug do macOS
+*.dSYM
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
